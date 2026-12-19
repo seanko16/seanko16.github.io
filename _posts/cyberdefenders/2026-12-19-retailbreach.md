@@ -1,6 +1,6 @@
 ---
 title: "RetailBreach"
-date: 2026-12-19 18:00:00 +0200
+date: 2026-12-19 13:00:00 +0200
 categories: [Writeups, CyberDefenders]
 tags: [network-forensics, wireshark, gobuster, xss, session-hijacking, path-traversal]
 description: Following an attacker through a packet capture, from directory brute-forcing to a stored XSS that stole an admin's session cookie, and a path traversal in the admin panel's log viewer.
