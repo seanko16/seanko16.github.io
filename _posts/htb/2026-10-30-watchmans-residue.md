@@ -1,7 +1,7 @@
 ---
 title: "The Watchman's Residue: Holmes CTF 2025 Chapter 2"
 date: 2026-10-30 12:00:00 +0200
-categories: [Writeups, HTB Sherlocks]
+categories: [Writeups, HTB]
 tags: [dfir, wireshark, teamviewer, registry, usn-journal, keepass, hashcat, prompt-injection]
 description: Tracing a prompt-injection attack on a help-desk AI through TeamViewer access, credential dumping, exfiltration and Winlogon persistence.
 image:
